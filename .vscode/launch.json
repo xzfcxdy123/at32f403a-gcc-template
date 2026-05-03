@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "cortex-debug",
+      "request": "launch",
+      "name": "Debug AT32",
+      "servertype": "openocd",
+      "interface": "swd",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/Debug/${workspaceFolderBasename}.elf",
+      "svdFile": "${workspaceFolder}/at32f403a.svd",
+      "configFiles": [
+        "at32f40x.cfg"
+      ],
+      "runToEntryPoint": "main",
+      "showDevDebugOutput": "raw",
+      "gdbPath": "arm-none-eabi-gdb",
+      "preLaunchTask": "build"
+    }
+  ]
+}
